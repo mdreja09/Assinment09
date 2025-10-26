@@ -10,23 +10,22 @@ class NewPage extends StatefulWidget {
 }
 
 class _NewPageState extends State<NewPage> {
-  bool a = false;
+  bool isOn = false;
   bool c = false;
   int radio1 = 8;
+  int radio2 = 6;
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(backgroundColor: Colors.blue),
       body: Center(
         child: Column(
+          mainAxisAlignment: MainAxisAlignment.start,
+          crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Switch(
-              value: a,
-              onChanged: (b) {
-                a = b;
-
-                setState(() {});
-              },
+            Text(
+              "Basic CheakBox Grupe",
+              style: TextStyle(fontWeight: FontWeight.w800, fontSize: 20),
             ),
             Row(
               children: [
@@ -37,8 +36,84 @@ class _NewPageState extends State<NewPage> {
                     setState(() {});
                   },
                 ),
-                Text("data"),
+                Text("Saturday"),
               ],
+            ),
+            Row(
+              children: [
+                Checkbox(
+                  value: c,
+                  onChanged: (d) {
+                    c = d!;
+                    setState(() {});
+                  },
+                ),
+                Text("Sunday"),
+              ],
+            ),
+            Row(
+              children: [
+                Checkbox(
+                  value: c,
+                  onChanged: (d) {
+                    c = d!;
+                    setState(() {});
+                  },
+                ),
+                Text("Monday"),
+              ],
+            ),
+            Row(
+              children: [
+                Checkbox(
+                  value: c,
+                  onChanged: (d) {
+                    c = d!;
+                    setState(() {});
+                  },
+                ),
+                Text("Tuesday"),
+              ],
+            ),
+            Row(
+              children: [
+                Checkbox(
+                  value: c,
+                  onChanged: (d) {
+                    c = d!;
+                    setState(() {});
+                  },
+                ),
+                Text("Wednesday"),
+              ],
+            ),
+            Row(
+              children: [
+                Checkbox(
+                  value: c,
+                  onChanged: (d) {
+                    c = d!;
+                    setState(() {});
+                  },
+                ),
+                Text("Thursday"),
+              ],
+            ),
+            Row(
+              children: [
+                Checkbox(
+                  value: c,
+                  onChanged: (d) {
+                    c = d!;
+                    setState(() {});
+                  },
+                ),
+                Text("Friday"),
+              ],
+            ),
+            Text(
+              "Basic RadioBatton",
+              style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800),
             ),
             RadioMenuButton(
               value: 0,
@@ -47,8 +122,9 @@ class _NewPageState extends State<NewPage> {
                 radio1 = x!;
                 setState(() {});
               },
-              child: Text("data1"),
+              child: Text("Option 1"),
             ),
+
             RadioMenuButton(
               value: 1,
               groupValue: radio1,
@@ -57,32 +133,20 @@ class _NewPageState extends State<NewPage> {
 
                 setState(() {});
               },
-              child: Text("data2"),
+              child: Text("Option 2"),
             ),
-            RadioMenuButton(
-              value: 2,
-              groupValue: radio1,
-              onChanged: (v) {
-                radio1 = v!;
-                setState(() {});
-              },
-              child: Icon(Icons.person),
-            ),
-            RadioMenuButton(
-              value: 4,
-              groupValue: radio1,
-              onChanged: (r){
-                radio1 =r!;
+            Switch(
+              value: isOn,
+              onChanged: (bool newValue) {
                 setState(() {
-
+                  isOn = newValue;
                 });
-                log("=====$r");
               },
-              child: Text("Data"),
-            ),
-          ],
-        ),
-      ),
+     ),
+      ]
+    ),
+    ),
     );
+
   }
 }
