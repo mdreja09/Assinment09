@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:product_list/Tusk_4.dart';
 
 class Login02 extends StatefulWidget {
   const Login02({super.key});
@@ -8,6 +9,9 @@ class Login02 extends StatefulWidget {
 }
 
 class _Login02State extends State<Login02> {
+  List screen = [
+
+  ];
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -88,7 +92,10 @@ class _Login02State extends State<Login02> {
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         TextButton(
-                          onPressed: () {},
+                          onPressed: () {
+                            //............Prees korle jate Home Screen e niye jai........
+                            Navigator.pushReplacement(context, MaterialPageRoute(builder: (context) => Tusk44() ));
+                          },
                           child: Text(
                             "Sign Up",
                             style: TextStyle(fontSize: 25, color: Colors.grey),
